@@ -1,0 +1,11 @@
+{
+  "name": "UmeYc-Tools",
+  "author": "xiaochaom",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["tools", "clipboard", "qr-code", "phone"],
+    "description": "UmeYc 工具集，支持从手机扫码输入文本并写入 Steam Deck 剪贴板。",
+    "image": ""
+  }
+}

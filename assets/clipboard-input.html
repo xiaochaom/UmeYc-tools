@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="same-origin">
+<title>UmeYc 工具集 · 手机输入</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 36px 20px; background: #171a21; color: #fff; font: 16px/1.6 system-ui, sans-serif; }
+  main { max-width: 520px; margin: auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p { color: #bcc6d4; }
+  label { display: block; margin: 20px 0 8px; }
+  textarea { display: block; width: 100%; min-height: 190px; padding: 13px; border: 1px solid #58667a; border-radius: 8px; background: #252b35; color: #fff; font: inherit; resize: vertical; }
+  textarea:focus { outline: 2px solid #80cfff; }
+  button { width: 100%; margin-top: 16px; padding: 14px; border: 0; border-radius: 8px; background: #1a9fff; color: #fff; font: inherit; font-weight: 600; }
+  button:disabled { opacity: .55; }
+  #message { color: #80cfff; min-height: 1.6em; }
+  small { display: block; margin-top: 24px; color: #9aa8ba; }
+</style>
+<main>
+  <h1>手机输入</h1>
+  <p>输入内容后提交，文本会发送到 Steam Deck。</p>
+  <p id="message" role="status">{{MESSAGE}}</p>
+  <form id="input-form" style="display: {{FORM_DISPLAY}}" method="post">
+    <label for="text">要写入剪贴板的内容</label>
+    <textarea id="text" name="text" maxlength="65536" placeholder="在这里输入或粘贴文本" required autofocus></textarea>
+    <button id="submit" type="submit">发送到 Deck</button>
+  </form>
+  <small>请保持 Deck 上的扫码窗口打开。二维码 5 分钟内有效，每次只能提交一次。</small>
+</main>
+<script src="{{SCRIPT}}" defer></script>
+</html>
