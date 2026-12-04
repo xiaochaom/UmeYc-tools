@@ -38,6 +38,7 @@ jobs:
         run: |
           pnpm lint
           pnpm exec tsc --noEmit
+          pnpm test
           pnpm build
           python3 scripts/package.py
 

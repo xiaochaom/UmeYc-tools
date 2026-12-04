@@ -1,12 +1,13 @@
 {
   "name": "umeyc-tools",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "UmeYc Deck 工具集，支持从手机扫码输入并写入 Deck 剪贴板。",
   "type": "module",
   "scripts": {
     "build": "rollup -c",
     "watch": "rollup -c -w",
     "lint": "eslint src",
+    "test": "python3 -m unittest discover -s tests -v",
     "format:check": "prettier --check \"src/**/*.{ts,tsx}\"",
     "deck:build": "./scripts/build.sh"
   },

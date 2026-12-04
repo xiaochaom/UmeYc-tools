@@ -113,7 +113,7 @@ class ClipboardInputHandler(BaseHTTPRequestHandler):
         elif status["status"] == "received":
             self._send_page("内容已发送到 Deck，请回到 Deck。", done=True)
         else:
-            self._send_page(status["error"] or "")
+            self._send_page(status.get("error", ""))
 
     def do_POST(self):
         session = self.server.session
