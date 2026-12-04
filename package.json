@@ -1,6 +1,6 @@
 {
   "name": "umeyc-tools",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "description": "UmeYc Deck 工具集，支持从手机扫码输入并写入 Deck 剪贴板。",
   "type": "module",
   "scripts": {
